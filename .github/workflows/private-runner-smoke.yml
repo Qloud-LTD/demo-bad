@@ -15,7 +15,7 @@ jobs:
     runs-on: [self-hosted, Linux, ARM64, private-ubuntu]
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Representative non-release check
